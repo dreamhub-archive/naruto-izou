@@ -1,0 +1,60 @@
+// DM Environment file for Rise of Izou.dme.
+// All manual changes should be made outside the BEGIN_ and END_ blocks.
+// New source code should be placed in .dm files: choose File/New --> Code File.
+
+// BEGIN_INTERNALS
+// END_INTERNALS
+// BEGIN_FILE_DIR
+#define FILE_DIR .
+#define FILE_DIR "icons"
+#define FILE_DIR "icons/enemies"
+#define FILE_DIR "icons/items"
+#define FILE_DIR "icons/items/quest"
+#define FILE_DIR "icons/jutsu"
+#define FILE_DIR "icons/npcs"
+#define FILE_DIR "icons/player"
+#define FILE_DIR "icons/player/hair"
+#define FILE_DIR "icons/Summons"
+#define FILE_DIR "icons/turfs"
+#define FILE_DIR "images"
+#define FILE_DIR "images/login"
+#define FILE_DIR "music"
+// END_FILE_DIR
+
+// BEGIN_PREFERENCES
+#define DEBUG
+// END_PREFERENCES
+
+// BEGIN_INCLUDE
+#include "map\backup\Map.dmp"
+#include "Programming\admin.dm"
+#include "Programming\Battlesystem.dm"
+#include "Programming\bigicon.dm"
+#include "Programming\Browser.dm"
+#include "Programming\Communication.dm"
+#include "Programming\Creation.dm"
+#include "Programming\Exam.dm"
+#include "Programming\Gates.dm"
+#include "Programming\Inventory.dm"
+#include "Programming\Jutsu.dm"
+#include "Programming\Kage-System.dm"
+#include "Programming\LevelSys.dm"
+#include "Programming\Lighting.dm"
+#include "Programming\NPC.dm"
+#include "Programming\objs.dm"
+#include "Programming\Operations.dm"
+#include "Programming\Pets.dm"
+#include "Programming\Puppets.dm"
+#include "Programming\RolePlay.dm"
+#include "Programming\Squads.dm"
+#include "Programming\Star Jutsu.dm"
+#include "Programming\Startraining.dm"
+#include "Programming\StatPanel.dm"
+#include "Programming\Tournament.dm"
+#include "Programming\Training.dm"
+#include "Programming\turfs.dm"
+#include "Programming\Variables.dm"
+#include "Programming\Weapons.dm"
+#include "Programming\World.dm"
+// END_INCLUDE
+
