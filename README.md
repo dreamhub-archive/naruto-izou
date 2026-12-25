@@ -20,7 +20,7 @@ Cleanly separated into jutsu, NPC, inventory, battle, creation and levelling mod
 | **Contents** | 29 source files · 2 maps · 271 icon sheets · 3 sounds |
 
 **Browse it with sprite previews and in-page file viewing:**
-https://archive.atomixentertainment.org/naruto-izou
+https://atomixentertainment.org/naruto-izou
 
 Part of a [93-project archive of publicly released BYOND / Dream Maker game source](https://github.com/dreamhub-archive), preserved so it stays available.
 
